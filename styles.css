@@ -181,7 +181,8 @@ h2, h3 { margin: 0; line-height: 1.3; }
 .lead,
 .panel p,
 .steps p,
-.share p {
+.share p,
+.about p {
   color: var(--muted);
   font-size: 1.05rem;
   line-height: 1.65;
@@ -287,6 +288,10 @@ h2, h3 { margin: 0; line-height: 1.3; }
 .steps h3 { font-size: 1.02rem; }
 .steps p { margin: 0; }
 
+.about { margin: 8px 0 22px; }
+.about p { margin: 0 0 12px; }
+.about .never { color: var(--ink); font-weight: 800; }
+
 .share { margin-top: 8px; }
 
 .share .actions { margin: 14px 0 8px; }
@@ -360,7 +365,8 @@ footer p:first-child {
   body { background: #fff; color: #111; }
   .alert-bar, .skip, .actions, footer { display: none; }
   .notice { box-shadow: none; border: 1px solid #bbb; }
-  .lead, .panel p, .steps p, .share p, .fine { color: #222; }
+  .lead, .panel p, .steps p, .share p, .about p, .fine { color: #222; }
+  .about .never { color: #111; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
 }
 
